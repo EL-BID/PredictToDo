@@ -36,7 +36,7 @@ dependencies = [
     "holidays>=0.76",
     
     # Distributed Computing
-    "ray>=2.52.0",
+    "ray>=2.57.0",
     "dask>=2025.7.0",
     
     # AWS Integration
