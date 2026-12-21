@@ -34,7 +34,7 @@ sagemaker>=2.200.0
 awscli>=1.40.36
 
 # Development & Testing
-pytest>=8.4.0
+pytest>=9.0.3
 pytest-cov>=6.2.1
 pytest-mock>=3.14.1
 ruff>=0.12.0
