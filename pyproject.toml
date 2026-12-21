@@ -48,7 +48,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     # Testing
-    "pytest>=8.4.0",
+    "pytest>=9.0.3",
     "pytest-cov>=6.2.1",
     "pytest-mock>=3.14.1",
     "coverage>=7.9.1",
